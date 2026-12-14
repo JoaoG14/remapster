@@ -1,5 +1,7 @@
 # Remapster
 
+**English** · [Português (Brasil)](README.pt-BR.md)
+
 Remap any key on your Mac. Make Caps Lock an Escape, swap Command and Option on a PC keyboard, or hold a key to get arrows on the home row. Remapster lives in the menu bar, needs no driver, and puts every key back when you quit.
 
 ## Run it
